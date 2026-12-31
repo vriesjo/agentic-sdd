@@ -1,0 +1,10 @@
+agentic/workflow/instructions.md
+agentic/workflow/spec-driven-design.md
+agentic/context/context-lake.md
+.github/skills/agentic/SKILL.md
+.github/skills/feature-specification/SKILL.md
+.cursor/skills/agentic/SKILL.md
+.cursor/skills/feature-specification/SKILL.md
+.cursor/rules/spec-driven-design.mdc
+.cursor/rules/copilot-memory.mdc
+.cursor/rules/project-cursor-directory.mdc

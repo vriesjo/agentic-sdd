@@ -1,0 +1,10 @@
+---
+description: Follow AGENTS.md and the product pointer at spec-driven instructions
+alwaysApply: true
+---
+
+# Repository memory and agent workflow
+
+Follow `AGENTS.md`. For supported-behavior changes, that file points at `agentic/workflow/instructions.md`. When the user runs `/agentic`, follow `.github/skills/agentic/SKILL.md` (Cursor: `.cursor/skills/agentic/SKILL.md`).
+
+Do not inline architecture, scenarios, section shapes, or Plan/Specify/Build steps here. Load those in the phase pack.

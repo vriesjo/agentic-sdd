@@ -1,0 +1,10 @@
+---
+description: Stop at the spec-driven design review gates before changing supported behavior
+alwaysApply: true
+---
+
+# Spec-driven design gates
+
+For a change to supported behavior (a scenario, an endpoint, a forwarded route, or a contract in `agentic/context/scenarios.md`), follow `AGENTS.md`, which points at `agentic/workflow/instructions.md`, and `.github/skills/agentic/SKILL.md`. A bugfix that keeps the current scenario stays on the normal path.
+
+Do not edit application code until the feature is approved. Application code is named in `AGENTS.md`.
